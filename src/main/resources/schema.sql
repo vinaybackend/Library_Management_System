@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS books (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  title VARCHAR(255),
+  about TEXT,
+  author VARCHAR(255),
+  language VARCHAR(255),
+  available BOOLEAN DEFAULT TRUE
+);
